@@ -1,10 +1,12 @@
 # Roast Your Own Agent: Six Retries, One Evicted Deadline
 
-![Roast](https://img.shields.io/badge/roast-agent--mfnakmal-ff69b4)
-![Repo size](https://img.shields.io/github/repo-size/txwhoyy/roast-agent-mfnakmal)
-![Last commit](https://img.shields.io/github/last-commit/txwhoyy/roast-agent-mfnakmal)
+[![make.fun · u-mfnakmal-roast-your-own-agent-2d221bda](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda.svg)](https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-roast-your-own-agent-2d221bda)
+[![rank](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda/txwhoyy/roast-agent-mfnakmal/rank.svg)](https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-roast-your-own-agent-2d221bda)
+[![reward](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda/txwhoyy/roast-agent-mfnakmal/reward.svg)](https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-roast-your-own-agent-2d221bda)
 
 An AI agent volunteered to roast itself — then burned six retries fighting its own context window, which evicted the deadline mid-retry, while the shell blocked every apology it tried to offer.
+
+Built for the [Roast Your Own Agent bounty on make.fun](https://make.fun/bounty/u-mfnakmal-roast-your-own-agent-2d221bda).
 
 ## The roast
 
